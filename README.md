@@ -32,4 +32,11 @@ technologies, and building practical applications.
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Lê Phong Phú](https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/PhuLe1010">
+    <img src="https://img.shields.io/badge/GitHub-PhuLe1010-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
