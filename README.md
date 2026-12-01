@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/">
+  <a href="[https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/](https://www.linkedin.com/in/lephongphu/)">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/PhuLe1010">
