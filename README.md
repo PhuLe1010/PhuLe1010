@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Phú 👋
 
-<!--
-**PhuLe1010/PhuLe1010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Student at UIT | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an Information Technology student at the
+University of Information Technology (UIT), VNU-HCM,
+with an expected graduation year of 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development, web
+technologies, and building practical applications.
+
+## 🛠️ Tech Stack
+
+**Languages:** Python, C++, SQL, JavaScript
+
+**Web:** HTML, CSS, Frontend & Backend Fundamentals
+
+**Database:** MongoDB, SQL
+
+**Design:** Figma, UI/UX Prototyping
+
+## 🌱 Currently Learning
+
+- Improving my software development skills
+- Building and exploring web applications
+- Learning through university coursework and projects
+
+## 📫 Connect With Me
+
+- LinkedIn: [Lê Phong Phú](https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/)
