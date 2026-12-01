@@ -1,7 +1,7 @@
 <!-- GitHub Profile README — PhuLe1010/PhuLe1010 -->
 
 <p align="center">
-  <img src="./github-banner-v2.png" alt="Lê Phong Phú — Software Development and Web Technologies" width="100%" />
+  <img src="./github-banner.png.png" alt="Lê Phong Phú — Software Development and Web Technologies" width="100%" />
 </p>
 
 <h2 align="center">Hi, I'm Phú 👋</h2>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/">
+  <a href="https://www.linkedin.com/in/lephongphu/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
   </a>
   <a href="https://github.com/PhuLe1010/my-website">
@@ -97,7 +97,7 @@ Through student association activities at the **Faculty of Information Science a
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/">
+  <a href="https://www.linkedin.com/in/lephongphu/">
     <img src="https://img.shields.io/badge/LinkedIn-L%C3%AA_Phong_Ph%C3%BA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Lê Phong Phú" />
   </a>
 </p>
