@@ -1,4 +1,4 @@
-![GitHub Banner](./Dải dữ liệu phát sáng.png)
+![GitHub Banner](./github-banner.png)
 # Hi, I'm Phú 👋
 
 ### IT Student at UIT | Aspiring Software Developer
