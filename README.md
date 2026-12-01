@@ -12,13 +12,17 @@ technologies, and building practical applications.
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, C++, SQL, JavaScript
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mongodb,figma&theme=dark" alt="Python, C++, JavaScript, HTML, CSS, MongoDB, Figma" />
+</p>
 
-**Web:** HTML, CSS, Frontend & Backend Fundamentals
+**Programming Languages:** Python, C++, JavaScript, SQL
 
-**Database:** MongoDB, SQL
+**Web Development:** HTML, CSS, Frontend & Backend Fundamentals
 
-**Design:** Figma, UI/UX Prototyping
+**Databases:** SQL, MongoDB
+
+**UI/UX Design:** Figma, Interface Prototyping
 
 ## 🌱 Currently Learning
 
