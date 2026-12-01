@@ -86,13 +86,6 @@ university coursework, hands-on practice, and team projects.
 A web development project using Next.js,
 TypeScript, React, and Tailwind CSS.
 
-### 🔍 Recommendation Systems
-
-**[github-repositories-recommendation](https://github.com/PhuLe1010/github-repositories-recommendation)**
-
-Exploring approaches to recommending GitHub repositories
-based on user interests and activities.
-
 ---
 
 ## 🤝 Leadership & Community
